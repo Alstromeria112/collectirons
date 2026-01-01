@@ -1,0 +1,9 @@
+name: CollectIrons
+version: '1.0'
+main: com.me1q.collectIrons.CollectIrons
+api-version: '1.21'
+authors: [ me1q ]
+
+commands:
+  collect:
+    usage: /collect
